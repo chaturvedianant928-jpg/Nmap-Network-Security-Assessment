@@ -1,0 +1,4 @@
+# Nmap 7.99 scan initiated Tue Dec 15 05:48:29 2026 as: /usr/lib/nmap/nmap --privileged -p 139,445 --script smb-enum-shares -oA /home/kali/Nmap-Project/Scan_Results/smb_share_enum 192.168.56.104
+Host: 192.168.56.104 ()	Status: Up
+Host: 192.168.56.104 ()	Ports: 139/open/tcp//netbios-ssn///, 445/open/tcp//microsoft-ds///
+# Nmap done at Tue Dec 15 05:48:33 2026 -- 1 IP address (1 host up) scanned in 4.02 seconds
