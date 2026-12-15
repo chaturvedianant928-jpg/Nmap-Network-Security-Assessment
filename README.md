@@ -1,28 +1,35 @@
 # Nmap Network Security Assessment
 
 ## Project Overview
-This project focuses on network scanning, port identification,
-service enumeration, and vulnerability assessment using Nmap.
+This project demonstrates network scanning, service enumeration, and vulnerability assessment using Nmap in an isolated virtual lab.
 
 ## Objectives
-- Discover hosts in an authorized lab environment.
+- Discover active hosts.
 - Identify open ports and running services.
-- Enumerate service versions.
-- Research potential security vulnerabilities.
-- Assess risks and recommend remediation.
-
-## Tools Used
-- Kali Linux
-- Nmap
-- Oracle VirtualBox
-- Metasploitable 2 (Lab Target)
+- Perform service and version detection.
+- Conduct basic vulnerability assessment.
+- Document security findings and remediation recommendations.
 
 ## Lab Environment
-The assessment will be conducted in an isolated virtual lab.
+- Kali Linux – Assessment Machine
+- Metasploitable 2 – Intentionally Vulnerable Target
+- Oracle VirtualBox – Virtualization Platform
+- Host-only Network – Isolated Lab
 
-## Project Status
-In Progress
+## Tools Used
+- Nmap
+- SearchSploit
+- Kali Linux
+- VirtualBox
 
-## Evidence and Results
-Scan results, screenshots, vulnerability findings,
-and the final report will be added as the project progresses.
+## Project Structure
+- FINDINGS – Vulnerability and risk assessment
+- REPORT – Final project report
+- SCAN-RESULT – Nmap scan outputs
+- SCREENSHOTS – Project evidence
+
+## Scope and Safety
+All assessments were conducted against an intentionally vulnerable virtual machine in an isolated lab environment. No external systems were scanned.
+
+## Conclusion
+The assessment identified exposed services and potential security weaknesses. Findings were documented with corresponding risk assessments and remediation recommendations.
